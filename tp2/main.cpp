@@ -57,4 +57,8 @@ int main() {
 
     cout << knn_3.evaluate(trainData, testData, ground_truth) << endl;
 
+    KNN knn_4(1, "edr");
+
+    cout << knn_4.evaluate(trainData, testData, ground_truth) << endl;
+
 }

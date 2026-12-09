@@ -5,9 +5,13 @@
 
 using namespace std;
 
-TimeSeriesGenerator::TimeSeriesGenerator() : seed(42) {}
+TimeSeriesGenerator::TimeSeriesGenerator() : seed(42) {
+    srand(seed);
+}
 
-TimeSeriesGenerator::TimeSeriesGenerator(int _seed) : seed(_seed) {}
+TimeSeriesGenerator::TimeSeriesGenerator(int _seed) : seed(_seed) {
+    srand(seed);
+}
 
 void TimeSeriesGenerator::printTimeSeries(const vector<double>& vect) {
     auto oldFlags = cout.flags();

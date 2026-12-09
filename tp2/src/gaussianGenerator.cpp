@@ -4,27 +4,17 @@
 
 using namespace std;
 
-GaussianGenerator::GaussianGenerator() : mean(10), stddev(3), TimeSeriesGenerator() {
-    srand(seed);
-}
-
-GaussianGenerator::GaussianGenerator(int _seed) : mean(10), stddev(3), TimeSeriesGenerator(_seed) {
-    srand(seed);
-}
-
-GaussianGenerator::GaussianGenerator(double _mean, double _stddev) : mean(_mean), stddev(_stddev), TimeSeriesGenerator() {
-    srand(seed);
-}
-
-GaussianGenerator::GaussianGenerator(double _mean, double _stddev, int _seed) : mean(_mean), stddev(_stddev), TimeSeriesGenerator(_seed) {
-    srand(seed);
-}
+GaussianGenerator::GaussianGenerator() : mean(10), stddev(3), TimeSeriesGenerator() {}
+GaussianGenerator::GaussianGenerator(int _seed) : mean(10), stddev(3), TimeSeriesGenerator(_seed) {}
+GaussianGenerator::GaussianGenerator(double _mean, double _stddev) : mean(_mean), stddev(_stddev), TimeSeriesGenerator() {}
+GaussianGenerator::GaussianGenerator(double _mean, double _stddev, int _seed) : mean(_mean), stddev(_stddev), TimeSeriesGenerator(_seed) {}
 
 double GaussianGenerator::generateRand() {
     return (rand() + 1.0) / (RAND_MAX + 1.0);
 }
 
 vector<double> GaussianGenerator::generateTimeSeries(int size) {
+    srand(seed);
 
     vector<double> res {};
     res.reserve(size);

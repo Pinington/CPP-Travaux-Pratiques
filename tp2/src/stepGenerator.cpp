@@ -3,15 +3,13 @@
 
 using namespace std;
 
-StepGenerator::StepGenerator() : TimeSeriesGenerator() {
-    srand(seed);
-}
-StepGenerator::StepGenerator(int _seed) : TimeSeriesGenerator(_seed) {
-    srand(seed);
-}
+StepGenerator::StepGenerator() : TimeSeriesGenerator() {}
+StepGenerator::StepGenerator(int _seed) : TimeSeriesGenerator(_seed) {}
 
 vector<double> StepGenerator::generateTimeSeries(int size)
 {
+    srand(seed);
+    
     vector<double> res {};
     res.reserve(size);
 
