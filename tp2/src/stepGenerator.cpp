@@ -7,9 +7,7 @@ StepGenerator::StepGenerator() : TimeSeriesGenerator() {}
 StepGenerator::StepGenerator(int _seed) : TimeSeriesGenerator(_seed) {}
 
 vector<double> StepGenerator::generateTimeSeries(int size)
-{
-    srand(seed);
-    
+{    
     vector<double> res {};
     res.reserve(size);
 

@@ -10,8 +10,6 @@ SinWaveGenerator::SinWaveGenerator(double _amplitude, double _frequency, double 
 
 vector<double> SinWaveGenerator::generateTimeSeries(int size)
 {
-    srand(seed);
-
     vector<double> res;
     res.reserve(size);
 

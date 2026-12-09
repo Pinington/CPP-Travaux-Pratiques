@@ -14,8 +14,6 @@ double GaussianGenerator::generateRand() {
 }
 
 vector<double> GaussianGenerator::generateTimeSeries(int size) {
-    srand(seed);
-
     vector<double> res {};
     res.reserve(size);
 
